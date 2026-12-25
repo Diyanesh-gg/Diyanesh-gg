@@ -63,7 +63,6 @@ I'm an AI Engineer with a background in artificial intelligence, data science, r
 | Project | Description | Technologies | Status |
 |---|---|---|---|
 | **Agent Labeller** | AI-assisted dataset annotation platform with planned bounding boxes, segmentation and local or rental GPU workflows. | React, Python, OpenAI API | Planned |
-| **Predictive Food Shelf Life** | IoT-based food freshness monitoring and shelf-life prediction using environmental and gas sensor data. | ESP32, Random Forest, ThingSpeak, Azure | Academic project |
 | **Industrial Robot Vision Alignment** | Camera-guided robotic arm positioning using ArUco markers, calibration and coordinate mapping. | JAKA, Python, OpenCV | Prototype |
 | **Real-Time Lip Reading** | Visual speech recognition using a 3D convolutional neural network. | Python, Deep Learning, 3D CNN | Academic project |
 | **Underwater Image Enhancement** | Computer vision research focused on improving underwater image quality. | Python, EUVP, Image Processing | Academic project |
@@ -111,7 +110,7 @@ As part of **PY Robotics**, I contribute to electronics, system integration and 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
 -->
-[![PY Robotics](https://img.shields.io/badge/PY_Robotics-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/py_roboticsz/)
+[![Diyanesh](https://img.shields.io/badge/Diyanesh-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vibez_of_diyanesh/)
 
 ---
 
